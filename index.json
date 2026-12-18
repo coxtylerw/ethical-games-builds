@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-11-25T23:59:20Z",
+  "updated": "2026-12-18T03:36:34Z",
   "apps": [
     {
       "id": "app.ethicalgames.installer",
       "name": "Ethical Games Installer",
       "game": "Installs and updates the test builds",
-      "versionName": "0.1.5",
-      "versionCode": 6,
-      "apk": "https://github.com/coxtylerw/ethical-games-builds/releases/download/installer-v0.1.5/ethical-games-installer-0.1.5.apk",
-      "sha256": "e74348c8319486b31c1c178724672ecb606b5f02abe7534b0d927b04512151c9",
-      "size": 11616842,
-      "notes": "A new icon in the family style",
+      "versionName": "0.1.6",
+      "versionCode": 7,
+      "apk": "https://github.com/coxtylerw/ethical-games-builds/releases/download/installer-v0.1.6/ethical-games-installer-0.1.6.apk",
+      "sha256": "4103a5d353322860d5bc19eeef42a924194832030129aa2f423b7977241103e5",
+      "size": 11616874,
+      "notes": "Knows about Ethical Water Sort",
       "oldIds": []
     },
     {
